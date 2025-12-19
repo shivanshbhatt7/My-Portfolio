@@ -1,0 +1,25 @@
+.projects{
+    text-align: center;
+    /* justify-content: center; */
+    /* align-items: center; */
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    max-width: 75rem;
+    /* gap: 2rem; */
+    
+}
+.projects .car{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0rem 4rem;
+    
+    gap: 2rem;
+}
+@media (max-width: 840px) {
+    .projects .car {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+

@@ -1,0 +1,23 @@
+footer{
+    margin: 0 auto;
+    max-width: 75rem;
+    text-align: center;
+}
+footer p span{
+    color: yellow;
+    cursor: pointer;
+}
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+}
+footer ul li a{
+    color: white;
+    opacity: .5;
+
+}
+footer ul li a:hover{
+    opacity: 1;  
+}

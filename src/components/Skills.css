@@ -1,0 +1,74 @@
+.Skills {
+    max-width: 65rem;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.skillbar {
+    display: flex;
+    text-align: left;
+    gap: 2rem;
+    background-color: rgb(50, 50, 50);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    cursor: pointer;
+}
+
+.skillbar:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  transition: .4s;
+  cursor: pointer;
+}
+.skillbar img {
+    height: 4rem;
+}
+
+.skillbars {
+    padding: 2rem;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.skillDesc {
+    margin: 2rem;
+    font-size: 1.3rem;
+    padding: 1rem;
+}
+
+.skillTitle h1 {
+    font-size: 4rem;
+}
+
+@media screen and (max-width:840px) {
+    .Skills {
+        font-size: 2vw;
+        padding: .6rem;
+    }
+
+    .skillTitle h1 {
+        font-size: 3rem;
+    }
+
+}
+
+@media screen and (max-width:420px) {
+    .skillDesc {
+        font-size: .8rem;
+
+    }
+
+    .skillTitle h1 {
+        font-size: 1.7rem;
+    }
+
+    .Skills {
+        padding: .6rem;
+    }
+
+    .skillbar p {
+        font-size: .6rem;
+    }
+}
